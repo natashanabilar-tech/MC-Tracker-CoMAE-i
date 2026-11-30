@@ -8,6 +8,6 @@
    NEVER put the "service_role" or "secret" key in this file.
    ===================================================================== */
 window.MC_CONFIG = {
-  SUPABASE_URL: "PASTE_YOUR_SUPABASE_URL_HERE",
-  SUPABASE_ANON_KEY: "PASTE_YOUR_SUPABASE_ANON_KEY_HERE"
+  SUPABASE_URL: "https://wkowrqtjcmbgbxzqfhxb.supabase.co",
+  SUPABASE_ANON_KEY: "sb_publishable_Dd3ICUmX1ElOpCySuy9fFw_tFeTwRD9"
 };
